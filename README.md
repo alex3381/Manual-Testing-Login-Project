@@ -8,7 +8,7 @@ The project demonstrates a structured manual QA process covering test planning, 
 
 The focus of this project is to validate the Login functionality from a user perspective and confirm that the application responds correctly to valid, invalid, blank, and security-related login scenarios.
 
----
+
 
 ## Application Under Test
 
@@ -34,7 +34,7 @@ Login page:
 https://tutorialsninja.com/demo/index.php?route=account/login
 ```
 
----
+
 
 ## Project Objective
 
@@ -44,7 +44,7 @@ The project checks whether users can log in successfully with valid credentials 
 
 This project also includes checks for password masking, field placeholders, keyboard navigation, browser back-button behaviour, forgotten password navigation, session behaviour, and unsuccessful login attempt handling.
 
----
+
 
 ## Scope of Testing
 
@@ -85,7 +85,7 @@ The following areas are not covered in this Login module cycle:
 * Performance testing
 * Admin panel testing
 
----
+
 
 ## Test Artefacts Included
 
@@ -101,7 +101,7 @@ This repository includes the main QA artefacts for the Login module.
 | Login Mind Map        | Visual coverage map showing Login test areas                                                          |
 | README                | Project overview and repository guide                                                                 |
 
----
+
 
 ## Folder Structure
 
@@ -129,7 +129,7 @@ tutorialsninja-login-manual-testing-project/
     └── login-test-cases-mind-map.pdf
 ```
 
----
+
 
 ## Login Test Coverage
 
@@ -156,7 +156,7 @@ The Login module test cases are structured using the following IDs:
 | TC_LOGIN_017 | Login session timeout                               |
 | TC_LOGIN_018 | Navigation to Login page from New Customer section  |
 
----
+
 
 ## Test Design Techniques Used
 
@@ -172,7 +172,7 @@ The following manual testing techniques were applied:
 | UI Validation              | Used to check Login page fields, labels, and placeholders              |
 | Basic Security Observation | Used to check password masking and browser inspection behaviour        |
 
----
+
 
 ## Evidence Captured
 
@@ -206,7 +206,7 @@ Pending evidence items are tracked separately under:
 
 This allows completed evidence and outstanding evidence to remain clearly separated.
 
----
+
 
 ## Reports
 
@@ -223,7 +223,7 @@ Reports are stored under:
 04-reports/
 ```
 
----
+
 
 ## Tools Used
 
@@ -237,7 +237,7 @@ Reports are stored under:
 | GitHub                  | Portfolio presentation and project storage                                             |
 | XMind-style Mind Map    | Visual test coverage planning                                                          |
 
----
+
 
 ## Skills Demonstrated
 
@@ -257,7 +257,7 @@ This project demonstrates practical manual QA skills, including:
 * preparing test execution and test summary reports;
 * presenting QA work in a clean GitHub portfolio structure.
 
----
+
 
 ## Project Status
 
@@ -273,7 +273,7 @@ This project demonstrates practical manual QA skills, including:
 | Test Summary Report        | Completed                         |
 | GitHub Portfolio Structure | Completed                         |
 
----
+
 
 ## Next Steps
 
@@ -285,7 +285,7 @@ Planned next steps include:
 4. Upload the completed project folder to GitHub.
 5. Continue the TutorialsNinja portfolio with the next module, such as Forgotten Password, Search, Add to Cart, or Shopping Cart.
 
----
+
 
 ## Notes
 
